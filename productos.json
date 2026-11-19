@@ -1,0 +1,617 @@
+{
+  "actualizado": "2026-11-05T20:37:13.415048Z",
+  "dominio": "productos",
+  "items": [
+    {
+      "icon": "local_fire_department",
+      "id": "cony-clasica",
+      "name": "Cony Clasica",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "star",
+      "id": "cony-golden",
+      "name": "Cony Golden",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "lunch_dining",
+      "id": "coney-burguers",
+      "name": "Coney Burguers",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "add_circle",
+      "id": "extras",
+      "name": "Extras",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "restaurant",
+      "id": "cony-especiales",
+      "name": "Cony Especiales",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "category",
+      "id": "combos-cony",
+      "name": "Combos Cony",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "egg",
+      "id": "cony-cheese-strips",
+      "name": "Cony Cheese Strips",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "cake",
+      "id": "cony-cheese-otros",
+      "name": "Cony Cheese Otros",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "soup_kitchen",
+      "id": "purees",
+      "name": "Purees",
+      "tabla": "product_categories"
+    },
+    {
+      "icon": "local_drink",
+      "id": "salsas",
+      "name": "Salsas",
+      "tabla": "product_categories"
+    },
+    {
+      "category_id": "cony-clasica",
+      "description": "Papas fritas rusticas, salsas, queso rallado",
+      "id": "prod-001",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Cony Patata",
+      "preparation_time": 8,
+      "price": 13,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-clasica",
+      "description": "Papas rusticas, 2 toppings, 6 salsas, queso",
+      "id": "prod-002",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Chispy Cony",
+      "preparation_time": 12,
+      "price": 24,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-clasica",
+      "description": "Papas rusticas, 3 toppings, 6 salsas, queso",
+      "id": "prod-003",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Mega Cony",
+      "preparation_time": 15,
+      "price": 35,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-golden",
+      "description": "Papas rusticas, 2 mini hamburguesas, cheddar, tocino",
+      "id": "prod-loki-burguers",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Loki Burguers",
+      "preparation_time": 15,
+      "price": 42,
+      "tabla": "products"
+    },
+    {
+      "category_id": "coney-burguers",
+      "description": "Carne res, pollo crispy, mozzarella, salsa Chick Fil A, papas",
+      "id": "prod-la-cone",
+      "image_url": "",
+      "is_available": 1,
+      "name": "La Cone",
+      "preparation_time": 12,
+      "price": 32,
+      "tabla": "products"
+    },
+    {
+      "category_id": "extras",
+      "description": "Chorizo parrillero adicional",
+      "id": "extra-chorizo",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Chorizo Parrillero",
+      "preparation_time": 3,
+      "price": 6,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-clasica",
+      "description": "Papas fritas rusticas, salsas, queso rallado",
+      "id": "prod-cony-patata",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Cony Patata",
+      "preparation_time": 8,
+      "price": 13,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-clasica",
+      "description": "Papas rusticas, 2 toppings, 6 salsas, queso",
+      "id": "prod-chispy-cony",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Chispy Cony",
+      "preparation_time": 12,
+      "price": 24,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-clasica",
+      "description": "Papas rusticas, 3 toppings, 6 salsas, queso",
+      "id": "prod-mega-cony",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Mega Cony",
+      "preparation_time": 15,
+      "price": 35,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-golden",
+      "description": "Papas rusticas, 320g carne parrilla, 6 salsas, queso",
+      "id": "prod-cony-churrasco",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Cony Churrasco",
+      "preparation_time": 15,
+      "price": 38,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-golden",
+      "description": "Papas rusticas, tiras milanesa napolitana, 6 salsas",
+      "id": "prod-napo-milanese",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Napo Milanese",
+      "preparation_time": 12,
+      "price": 28,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-especiales",
+      "description": "Papas rusticas, 2 chorizos parrileros, 6 salsas, queso",
+      "id": "prod-chory-crunch",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Chory Crunch",
+      "preparation_time": 12,
+      "price": 24,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-especiales",
+      "description": "Papas rusticas, tocino, jamon ahumado, 6 salsas, queso",
+      "id": "prod-tocineto",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Tocineto",
+      "preparation_time": 10,
+      "price": 24,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-especiales",
+      "description": "Papas rusticas, pipocas pollo broaster, 6 salsas, queso",
+      "id": "prod-crispy-cony",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Crispy Cony",
+      "preparation_time": 12,
+      "price": 23,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-especiales",
+      "description": "Papas rusticas, alitas BBQ, 6 salsas, queso",
+      "id": "prod-alitas-bbq",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Alitas a la BBQ",
+      "preparation_time": 15,
+      "price": 22,
+      "tabla": "products"
+    },
+    {
+      "category_id": "combos-cony",
+      "description": "Papas rusticas, 2 chorizos, salchicha, 3 salsas, queso, soda",
+      "id": "prod-chory-lover",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Chory Lover",
+      "preparation_time": 15,
+      "price": 52,
+      "tabla": "products"
+    },
+    {
+      "category_id": "combos-cony",
+      "description": "Papas rusticas, alitas, pipocas, chicken fingers, 3 salsas, soda",
+      "id": "prod-box-chicken",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Box Chicken",
+      "preparation_time": 15,
+      "price": 62,
+      "tabla": "products"
+    },
+    {
+      "category_id": "combos-cony",
+      "description": "Papas rusticas, 4 piezas pollo, pure papa, 3 salsas, soda",
+      "id": "prod-cuarteto-chicken",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Cuarteto Chicken",
+      "preparation_time": 20,
+      "price": 69,
+      "tabla": "products"
+    },
+    {
+      "category_id": "coney-burguers",
+      "description": "Carne res, tocino, mozzarella, pico de gallo, takis, papas",
+      "id": "prod-la-chule",
+      "image_url": "",
+      "is_available": 1,
+      "name": "La Chule",
+      "preparation_time": 12,
+      "price": 32,
+      "tabla": "products"
+    },
+    {
+      "category_id": "coney-burguers",
+      "description": "Carne res, chorizo churrasquero, mozzarella, salsa ajo, papas",
+      "id": "prod-garlic",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Garlic",
+      "preparation_time": 12,
+      "price": 32,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-strips",
+      "description": "Tiras pollo salteado, camote frito, 6 salsas, queso",
+      "id": "prod-strips-pollo-salteado",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Strips Pollo Salteado",
+      "preparation_time": 12,
+      "price": 23,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-strips",
+      "description": "Tiras asado, camote frito, 6 salsas, queso",
+      "id": "prod-strips-asado",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Strips de Asado",
+      "preparation_time": 12,
+      "price": 28,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-strips",
+      "description": "Tiras pollo plancha, aro cebolla, 6 salsas, queso",
+      "id": "prod-strips-pollo-plancha",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Strips Pollo Plancha",
+      "preparation_time": 12,
+      "price": 23,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-otros",
+      "description": "Papas rusticas, 2 tacos pizza, 6 salsas, queso",
+      "id": "prod-pizza-tacot",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pizza Tacot",
+      "preparation_time": 10,
+      "price": 22,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-otros",
+      "description": "Papas rusticas, burger pollo crispy, 6 salsas",
+      "id": "prod-coney-crispy",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Coney Crispy",
+      "preparation_time": 12,
+      "price": 28,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-otros",
+      "description": "Papas rusticas, 2 palos pizza chips, 6 salsas",
+      "id": "prod-pizza-chips",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pizza Chips",
+      "preparation_time": 10,
+      "price": 22,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-otros",
+      "description": "Papas rusticas, 2 tacos burgueros, 6 salsas, queso",
+      "id": "prod-burguer-tacot",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Burguer Tacot",
+      "preparation_time": 12,
+      "price": 28,
+      "tabla": "products"
+    },
+    {
+      "category_id": "cony-cheese-otros",
+      "description": "Papas rusticas, 2 panchitos pizza, 6 salsas",
+      "id": "prod-pizzadogs",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pizzadogs",
+      "preparation_time": 10,
+      "price": 25,
+      "tabla": "products"
+    },
+    {
+      "category_id": "purees",
+      "description": "Pure papas, trozos crispy, salsas",
+      "id": "prod-pure-crispy",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pure Crispy",
+      "preparation_time": 8,
+      "price": 25,
+      "tabla": "products"
+    },
+    {
+      "category_id": "purees",
+      "description": "Pure papas, tocino, salsas",
+      "id": "prod-pure-bacon",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pure Bacon",
+      "preparation_time": 8,
+      "price": 25,
+      "tabla": "products"
+    },
+    {
+      "category_id": "purees",
+      "description": "Pure papas, birria, salsas",
+      "id": "prod-pure-birria",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pure Birria",
+      "preparation_time": 10,
+      "price": 25,
+      "tabla": "products"
+    },
+    {
+      "category_id": "extras",
+      "description": "Porcion tocino y jamon",
+      "id": "extra-tocino-jamon",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Tocino y Jamon",
+      "preparation_time": 3,
+      "price": 6,
+      "tabla": "products"
+    },
+    {
+      "category_id": "extras",
+      "description": "Mini dona de queso",
+      "id": "extra-mini-dona-queso",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Mini Dona Queso",
+      "preparation_time": 3,
+      "price": 7,
+      "tabla": "products"
+    },
+    {
+      "category_id": "extras",
+      "description": "Big dona de queso",
+      "id": "extra-big-dona-queso",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Big Dona Queso",
+      "preparation_time": 5,
+      "price": 12,
+      "tabla": "products"
+    },
+    {
+      "category_id": "extras",
+      "description": "Porcion pipocas de pollo",
+      "id": "extra-pipocas-pollo",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Pipocas Pollo",
+      "preparation_time": 5,
+      "price": 8,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Salsa tomate",
+      "id": "salsa-ketchup",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Ketchup",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Mayonesa",
+      "id": "salsa-mayonesa",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Mayonesa",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Mostaza",
+      "id": "salsa-mostaza",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Mostaza",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Perejil y ajo",
+      "id": "salsa-verde",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Salsa Verde",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Golf picante",
+      "id": "salsa-golf-picante",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Golf Picante",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "BBQ picante",
+      "id": "salsa-bbq-hot",
+      "image_url": "",
+      "is_available": 1,
+      "name": "BBQ HOT",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "BBQ dulce",
+      "id": "salsa-bbq",
+      "image_url": "",
+      "is_available": 1,
+      "name": "BBQ",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Maracuya",
+      "id": "salsa-maracuya",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Maracuya",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Miel mostaza",
+      "id": "salsa-miel-mostaza",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Miel y Mostaza",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Ajo tatemado",
+      "id": "salsa-ajo-tatemado",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Ajo Tatemado",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Mermelada locoto",
+      "id": "salsa-mermelada-locoto",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Mermelada Locoto",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Bufalo",
+      "id": "salsa-bufalo",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Bufalo",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Chick Fil A",
+      "id": "salsa-chick-fil-a",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Chick Fil A",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Bacon pina",
+      "id": "salsa-bacon-pina",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Bacon Pina",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    },
+    {
+      "category_id": "salsas",
+      "description": "Salsa de la casa",
+      "id": "salsa-coney",
+      "image_url": "",
+      "is_available": 1,
+      "name": "Coney",
+      "preparation_time": 1,
+      "price": 0,
+      "tabla": "products"
+    }
+  ],
+  "moneda": "BOB"
+}

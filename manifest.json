@@ -1,0 +1,29 @@
+{
+  "actualizado": "2026-11-05T12:24:11+00:00",
+  "dominios": [
+    "datos",
+    "pedidos",
+    "inventario",
+    "caja",
+    "calidad"
+  ],
+  "esquema": 1,
+  "moneda": "BOB",
+  "roles": [
+    "root",
+    "ceo",
+    "admin",
+    "quality",
+    "owner",
+    "supervisor",
+    "cook",
+    "attendant",
+    "cashier",
+    "delivery",
+    "client"
+  ],
+  "sistema": "ConyChips",
+  "sucursales": [
+    "br-001"
+  ]
+}

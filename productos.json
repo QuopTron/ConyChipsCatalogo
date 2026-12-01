@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-05T20:37:13.415048Z",
+  "actualizado": "2026-12-01T11:39:23.113142Z",
   "dominio": "productos",
   "items": [
     {
@@ -71,6 +71,7 @@
       "name": "Cony Patata",
       "preparation_time": 8,
       "price": 13,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -82,6 +83,7 @@
       "name": "Chispy Cony",
       "preparation_time": 12,
       "price": 24,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -93,6 +95,7 @@
       "name": "Mega Cony",
       "preparation_time": 15,
       "price": 35,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -104,6 +107,7 @@
       "name": "Loki Burguers",
       "preparation_time": 15,
       "price": 42,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -115,6 +119,7 @@
       "name": "La Cone",
       "preparation_time": 12,
       "price": 32,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -126,6 +131,7 @@
       "name": "Chorizo Parrillero",
       "preparation_time": 3,
       "price": 6,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -137,6 +143,7 @@
       "name": "Cony Patata",
       "preparation_time": 8,
       "price": 13,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -148,6 +155,7 @@
       "name": "Chispy Cony",
       "preparation_time": 12,
       "price": 24,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -159,6 +167,7 @@
       "name": "Mega Cony",
       "preparation_time": 15,
       "price": 35,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -170,6 +179,7 @@
       "name": "Cony Churrasco",
       "preparation_time": 15,
       "price": 38,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -181,6 +191,7 @@
       "name": "Napo Milanese",
       "preparation_time": 12,
       "price": 28,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -192,6 +203,7 @@
       "name": "Chory Crunch",
       "preparation_time": 12,
       "price": 24,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -203,6 +215,7 @@
       "name": "Tocineto",
       "preparation_time": 10,
       "price": 24,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -214,6 +227,7 @@
       "name": "Crispy Cony",
       "preparation_time": 12,
       "price": 23,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -225,6 +239,7 @@
       "name": "Alitas a la BBQ",
       "preparation_time": 15,
       "price": 22,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -236,6 +251,7 @@
       "name": "Chory Lover",
       "preparation_time": 15,
       "price": 52,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -247,6 +263,7 @@
       "name": "Box Chicken",
       "preparation_time": 15,
       "price": 62,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -258,6 +275,7 @@
       "name": "Cuarteto Chicken",
       "preparation_time": 20,
       "price": 69,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -269,6 +287,7 @@
       "name": "La Chule",
       "preparation_time": 12,
       "price": 32,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -280,6 +299,7 @@
       "name": "Garlic",
       "preparation_time": 12,
       "price": 32,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -291,6 +311,7 @@
       "name": "Strips Pollo Salteado",
       "preparation_time": 12,
       "price": 23,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -302,6 +323,7 @@
       "name": "Strips de Asado",
       "preparation_time": 12,
       "price": 28,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -313,6 +335,7 @@
       "name": "Strips Pollo Plancha",
       "preparation_time": 12,
       "price": 23,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -324,6 +347,7 @@
       "name": "Pizza Tacot",
       "preparation_time": 10,
       "price": 22,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -335,6 +359,7 @@
       "name": "Coney Crispy",
       "preparation_time": 12,
       "price": 28,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -346,6 +371,7 @@
       "name": "Pizza Chips",
       "preparation_time": 10,
       "price": 22,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -357,6 +383,7 @@
       "name": "Burguer Tacot",
       "preparation_time": 12,
       "price": 28,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -368,6 +395,7 @@
       "name": "Pizzadogs",
       "preparation_time": 10,
       "price": 25,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -379,6 +407,7 @@
       "name": "Pure Crispy",
       "preparation_time": 8,
       "price": 25,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -390,6 +419,7 @@
       "name": "Pure Bacon",
       "preparation_time": 8,
       "price": 25,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -401,6 +431,7 @@
       "name": "Pure Birria",
       "preparation_time": 10,
       "price": 25,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -412,6 +443,7 @@
       "name": "Tocino y Jamon",
       "preparation_time": 3,
       "price": 6,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -423,6 +455,7 @@
       "name": "Mini Dona Queso",
       "preparation_time": 3,
       "price": 7,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -434,6 +467,7 @@
       "name": "Big Dona Queso",
       "preparation_time": 5,
       "price": 12,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -445,6 +479,7 @@
       "name": "Pipocas Pollo",
       "preparation_time": 5,
       "price": 8,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -456,6 +491,7 @@
       "name": "Ketchup",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -467,6 +503,7 @@
       "name": "Mayonesa",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -478,6 +515,7 @@
       "name": "Mostaza",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -489,6 +527,7 @@
       "name": "Salsa Verde",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -500,6 +539,7 @@
       "name": "Golf Picante",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -511,6 +551,7 @@
       "name": "BBQ HOT",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -522,6 +563,7 @@
       "name": "BBQ",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -533,6 +575,7 @@
       "name": "Maracuya",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -544,6 +587,7 @@
       "name": "Miel y Mostaza",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -555,6 +599,7 @@
       "name": "Ajo Tatemado",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -566,6 +611,7 @@
       "name": "Mermelada Locoto",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -577,6 +623,7 @@
       "name": "Bufalo",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -588,6 +635,7 @@
       "name": "Chick Fil A",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -599,6 +647,7 @@
       "name": "Bacon Pina",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     },
     {
@@ -610,6 +659,7 @@
       "name": "Coney",
       "preparation_time": 1,
       "price": 0,
+      "service_types": "[\"dine_in\",\"takeout\",\"delivery\"]",
       "tabla": "products"
     }
   ],
